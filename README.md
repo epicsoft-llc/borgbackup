@@ -20,13 +20,13 @@ contained versions are listed in the [changelog](https://gitlab.com/epicsoft-net
 
 | Tag | Content |
 |---|---|
-| `1.0.1` | exactly this build - **use this in production** |
+| `1.0.2` | exactly this build - **use this in production** |
 | `1.0`, `1` | newest release of that line |
 | `stable`, `3.24` | rebuilt weekly on `alpine:3.24` |
 | `latest` | rebuilt weekly on `alpine:latest` |
 | `edge` | rebuilt weekly on `alpine:edge` - newest BorgBackup from Alpine edge, not for production |
 
-`1.0.1` contains BorgBackup `1.4.4`, Python `3.14.8` and Alpine `3.24.2`. The BorgBackup version is the one the
+`1.0.2` contains BorgBackup `1.4.5`, Python `3.14.10` and Alpine `3.24.3`. The BorgBackup version is the one the
 Alpine release ships.
 
 No longer built: `3.21` (Alpine `3.21`), `latest-arm` and `stable-arm` - `linux/arm64` is part of every tag.
