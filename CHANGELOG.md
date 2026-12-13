@@ -15,6 +15,17 @@ the versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 on `alpine:latest`. Each release entry names the contained versions: BorgBackup, Python and Alpine. The weekly builds
 (`latest`, `edge`, `stable`) are not listed here.
 
+## [1.1.0] - 2026-12-13
+
+### Contents
+
+- BorgBackup `1.4.5`, Python `3.14.11`, Alpine `3.25.0`
+
+### Changed
+
+- The stable line moves to Alpine `3.25` (was `3.24`): `stable`, every release and the new tag `3.25` build on
+  `alpine:3.25`; `3.24` is no longer rebuilt
+
 ## [1.0.2] - 2026-11-03
 
 ### Contents

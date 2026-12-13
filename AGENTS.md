@@ -26,7 +26,7 @@ the Alpine release ships.
 |---|---|---|
 | `latest` | branch `master`, rebuilt weekly | `alpine:latest` with the newest packages |
 | `edge` | branch `master`, rebuilt weekly | `alpine:edge` — newest BorgBackup, not for production |
-| `stable`, `3.24` | branch `master`, rebuilt weekly | `alpine:3.24` (`STABLE_VERSION`) |
+| `stable`, `3.25` | branch `master`, rebuilt weekly | `alpine:3.25` (`STABLE_VERSION`) |
 | `X.Y.Z`, `X.Y`, `X` | a git tag `X.Y.Z` | built on `STABLE_VERSION`, frozen at release time — the only tags a deployment should pin |
 
 A release does **not** move `latest`: that tag keeps its meaning, the weekly build on
@@ -76,7 +76,7 @@ line's tag (e.g. `3.24`) is no longer rebuilt from then on; list it under "no lo
 ## Local build / test commands
 
 ```bash
-docker build --pull --no-cache -t borgbackup:local --build-arg ALPINE_VERSION=3.24 .
+docker build --pull --no-cache -t borgbackup:local --build-arg ALPINE_VERSION=3.25 .
 docker run --rm borgbackup:local --version
 ```
 
