@@ -41,6 +41,7 @@ A release does **not** move `latest`: that tag keeps its meaning, the weekly bui
 | `release` | tag `X.Y.Z` | fails unless `CHANGELOG.md` has `## [X.Y.Z] - <date>`; same build on `STABLE_VERSION`, pushes `X.Y.Z`, `X.Y` and `X` to both registries |
 | `uploadReadme` | branch `master` | README as Docker Hub description, at most 25,000 characters |
 | `github-release` | tag `X.Y.Z`, after `release` | waits for the tag on GitHub, creates the release from the `CHANGELOG.md` entry |
+| `DEP:image`, `SEC:image` | default branch | warn about updates and known vulnerabilities in the published images, see [image-check](https://gitlab.com/epicsoft-networks/ci/-/blob/main/image-check/README.md) |
 
 The test (`borg --version`) runs **before** the push — a broken image never reaches a
 registry. A multi-platform build cannot be loaded locally, so the runner's own platform
