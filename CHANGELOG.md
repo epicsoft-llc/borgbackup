@@ -15,6 +15,17 @@ the versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 on `alpine:latest`. Each release entry names the contained versions: BorgBackup, Python and Alpine. The weekly builds
 (`latest`, `edge`, `stable`) are not listed here.
 
+## [1.1.2] - 2027-01-01
+
+### Contents
+
+- BorgBackup `1.4.5`, Python `3.14.11`, Alpine `3.25.1`
+
+### Security
+
+- musl `1.2.6-r9`: OVE-20261229-0001 and the rest of the fix for CVE-2026-107891
+- SQLite `3.54.1-r2`: CVE-2026-154739 and CVE-2026-154740
+
 ## [1.1.1] - 2026-12-25
 
 ### Contents
